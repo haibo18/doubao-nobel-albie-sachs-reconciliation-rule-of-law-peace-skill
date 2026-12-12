@@ -1,0 +1,5 @@
+name = "doubao-nobel-albie-sachs-reconciliation-rule-of-law-peace-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
